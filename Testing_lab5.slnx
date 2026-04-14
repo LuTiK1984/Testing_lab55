@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Lab5_Lombard.Tests/Lab5_Lombard.Tests.csproj" />
+  <Project Path="Testing_lab5/Testing_lab5.csproj" />
+</Solution>
